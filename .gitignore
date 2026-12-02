@@ -1,0 +1,5 @@
+.DS_Store
+# Large media, if downloaded later
+01_mit_sources/lecture_videos/*.mp4
+01_mit_sources/recitation_videos/*.mp4
+01_mit_sources/instructor_insights/*.mp4
